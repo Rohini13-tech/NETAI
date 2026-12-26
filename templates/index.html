@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NETAI | AI Network Troubleshooting</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div>
+            <h1>NETAI</h1>
+            <p>Intelligent Network Monitoring & Troubleshooting</p>
+        </div>
+        <span class="status-badge">Network Monitor</span>
+    </header>
+
+    <main class="container">
+
+        <section class="panel">
+            <h2>Network Overview</h2>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Average Latency</h3>
+                    <p id="latency">-- ms</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Packet Loss</h3>
+                    <p id="packetLoss">-- %</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Network Status</h3>
+                    <p id="networkStatus">Waiting...</p>
+                </div>
+            </div>
+
+            <button id="scanButton" onclick="loadNetwork()">
+                Run Network Scan
+            </button>
+        </section>
+
+        <section class="panel">
+            <h2>Connectivity Tests</h2>
+            <div id="networkResults">
+                Waiting for scan...
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Fault Detection & Root Cause Analysis</h2>
+            <div id="diagnosisResults">
+                Waiting for network diagnosis...
+            </div>
+        </section>
+
+        <section class="panel" id="devices">
+            <h2>Network Adapters</h2>
+            <div id="adapterResults">
+                Waiting for scan...
+            </div>
+        </section>
+
+        <section class="panel" id="history">
+            <h2>Network Performance History</h2>
+            <p>Latency trends across recent network scans</p>
+            <canvas id="latencyChart"
+                    style="display:block; width:100%; height:260px;">
+            </canvas>
+        </section>
+
+    </main>
+
+    <script src="/static/app.js"></script>
+
+</body>
+</html>
